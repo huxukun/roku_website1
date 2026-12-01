@@ -10,6 +10,8 @@ import { loadSavedLang, setCurrentLang, getCurrentLang } from './i18n.js'
 import { initStyleSwitcher } from './styleSwitcher.js'
 import { initBootScreen, markBootStep, finishBoot, minBootVisibleRemaining } from './bootSequence.js'
 import { initHud } from './hud.js'
+import { initPhosphor } from './phosphor.js'
+import { initCrtAmbience } from './crtAmbience.js'
 
 /* ==========================================================================
  * 入口模块只负责 UI，3D 场景按需动态加载（见 sceneApp.js）。
@@ -296,6 +298,11 @@ const init = async () => {
 
   // 三风格切换（synth / aero / y2k）+ 底部拉杆
   initStyleSwitcher()
+
+  // 荧光配色预设（终端文字，localStorage 持久化）
+  initPhosphor()
+  // CRT 氛围层：滚动亮带 / 偶发水平同步错位 / 轻微闪烁
+  initCrtAmbience()
 
   // UIManager 需要在创建前拿到音乐服务
   window.musicService = musicService

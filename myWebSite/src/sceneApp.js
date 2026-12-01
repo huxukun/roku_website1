@@ -5,7 +5,17 @@ import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js'
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js'
 import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js'
 import { VHSShader } from './VHSPass.js'
+import { CRTShader } from './CRTPass.js'
 import { bloomScale, maxPixelRatio, isMobile } from './perfConfig.js'
+
+/* 减弱动效偏好：CRT 噪点保持静态，不持续闪烁 */
+const reducedMotion = (() => {
+  try {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  } catch (error) {
+    return false
+  }
+})()
 
 import Scene from './Scene.js'
 import Camera from './Camera.js'
@@ -93,6 +103,13 @@ composer.addPass(bloomPass)
 const vhsPass = new ShaderPass(VHSShader)
 vhsPass.uniforms.resolution.value = new THREE.Vector2(sizes.width, sizes.height)
 composer.addPass(vhsPass)
+
+// CRT 玻璃面板后处理：曲率 / 子像素掩码 / 会聚偏移 / 暗角 / 噪点
+const crtPass = new ShaderPass(CRTShader)
+crtPass.uniforms.resolution.value = new THREE.Vector2(sizes.width, sizes.height)
+crtPass.uniforms.intensity.value = isMobile ? 0.5 : 1
+crtPass.uniforms.noise.value = reducedMotion ? 0 : 0.018
+composer.addPass(crtPass)
 
 const loadingScreen = document.getElementById('loading-screen')
 const loadingProgress = document.getElementById('loading-progress')
@@ -948,8 +965,9 @@ const tick = (time) => {
     }
   }
   
-  // 更新 VHS 后处理时间（驱动扫描线/抖动/噪点动画）
+  // 更新 VHS / CRT 后处理时间（驱动扫描线/抖动/噪点动画）
   vhsPass.uniforms.time.value = elapsedTime
+  crtPass.uniforms.time.value = reducedMotion ? 0 : elapsedTime
 
   composer.render()
 }
@@ -992,6 +1010,7 @@ function syncViewportSize() {
   composer.setSize(sizes.width, sizes.height)
   bloomPass.setSize(sizes.width * bloomScale, sizes.height * bloomScale)
   vhsPass.uniforms.resolution.value.set(sizes.width, sizes.height)
+  crtPass.uniforms.resolution.value.set(sizes.width, sizes.height)
   if (gridFloor) gridFloor.setResolution(sizes.width, sizes.height)
 }
 
