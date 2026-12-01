@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T10:26:03Z",
+  "apod": {
+    "title": "A Year of Sunspots",
+    "date": "2026-12-01",
+    "media_type": "image",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
+    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
+    "thumbnail_url": "",
+    "explanation": "Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can . To find out more details of what happened, though, ESA launched the Hera mission , which arrived in late October to image the asteroid pair . In the featured Hera image , the larger Didymos looks just like it used to -- but impacted Dimorphos , on the upper left, does not. Close inspection shows that smaller Dimorphos now has a new flattened region roughly the size of a stadium. This region will be closely studied to see how future Earth-defense impactors might be even better designed. Tomorrow's picture: a bell",
+    "copyright": "ESA , Hera mission"
+  },
+  "moon": {
+    "phase": 0.731,
+    "illumination": 0.56,
+    "name": "下弦",
+    "emoji": "🌗"
+  },
+  "sun": {
+    "sunrise": "06:47",
+    "sunset": "17:00"
+  },
+  "planets": [
+    {
+      "name": "木星",
+      "azimuth": "南",
+      "altitude": 71,
+      "time": "05:00"
+    },
+    {
+      "name": "火星",
+      "azimuth": "东南",
+      "altitude": 68,
+      "time": "05:00"
+    },
+    {
+      "name": "土星",
+      "azimuth": "南",
+      "altitude": 59,
+      "time": "20:00"
+    },
+    {
+      "name": "金星",
+      "azimuth": "东南",
+      "altitude": 17,
+      "time": "05:00"
+    }
+  ],
+  "event": {
+    "name": "双子座流星雨",
+    "date": "2026-12-14",
+    "days": 13,
+    "zhr": 150
+  }
+}
