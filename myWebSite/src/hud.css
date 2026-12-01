@@ -4,14 +4,36 @@
  * ========================================================================== */
 
 :root {
-  --hud-cyan: #32eaff;
-  --hud-cyan-dim: rgba(50, 234, 255, 0.55);
-  --hud-cyan-faint: rgba(50, 234, 255, 0.16);
+  /* 荧光粉预设（默认青色），由 phosphor.js 切换到 html[data-phosphor] */
+  --phos-rgb: 50, 234, 255;
+  --phos-white-rgb: 217, 254, 255;
+  --phos: #32eaff;
+  --hud-cyan: var(--phos);
+  --hud-cyan-dim: rgba(var(--phos-rgb), 0.55);
+  --hud-cyan-faint: rgba(var(--phos-rgb), 0.16);
   --hud-magenta: #ff2bd6;
   --hud-red: #ff4646;
-  --hud-white: #d9feff;
+  --hud-white: rgb(var(--phos-white-rgb));
   --hud-mono: ui-monospace, 'SFMono-Regular', 'Roboto Mono', Consolas, 'Courier New', monospace;
   --hud-sans: 'Segoe UI Light', 'Helvetica Neue', 'Microsoft YaHei', Arial, sans-serif;
+}
+
+html[data-phosphor='green'] {
+  --phos-rgb: 57, 255, 136;
+  --phos-white-rgb: 214, 255, 224;
+  --phos: #39ff88;
+}
+
+html[data-phosphor='amber'] {
+  --phos-rgb: 255, 176, 64;
+  --phos-white-rgb: 255, 233, 196;
+  --phos: #ffb040;
+}
+
+html[data-phosphor='white'] {
+  --phos-rgb: 226, 238, 245;
+  --phos-white-rgb: 255, 255, 255;
+  --phos: #e2eef5;
 }
 
 /* --------------------------------------------------------------------------
@@ -33,8 +55,8 @@
   letter-spacing: 0.16em;
   line-height: 2.05;
   text-align: left;
-  color: rgba(50, 234, 255, 0.86);
-  text-shadow: 0 0 10px rgba(50, 234, 255, 0.35);
+  color: rgba(var(--phos-rgb), 0.86);
+  text-shadow: 0 0 10px rgba(var(--phos-rgb), 0.35);
 }
 
 .boot-line {
@@ -56,7 +78,7 @@
   flex: 0 0 auto;
   min-width: 3.2em;
   text-align: right;
-  color: rgba(50, 234, 255, 0.45);
+  color: rgba(var(--phos-rgb), 0.45);
 }
 
 .boot-line.is-ok .boot-status {
@@ -68,11 +90,11 @@
 }
 
 .boot-line.is-skip .boot-status {
-  color: rgba(50, 234, 255, 0.3);
+  color: rgba(var(--phos-rgb), 0.3);
 }
 
 .boot-line.is-pending .boot-status {
-  color: rgba(50, 234, 255, 0.65);
+  color: rgba(var(--phos-rgb), 0.65);
 }
 
 /* 收起前闪烁三下，呼应参考作品的自检结束 */
@@ -129,8 +151,8 @@ body.racer-active .hud-layer {
   font-family: var(--hud-mono);
   font-size: 0.62rem;
   letter-spacing: 0.12em;
-  color: rgba(50, 234, 255, 0.86);
-  text-shadow: 0 0 10px rgba(50, 234, 255, 0.3);
+  color: rgba(var(--phos-rgb), 0.86);
+  text-shadow: 0 0 10px rgba(var(--phos-rgb), 0.3);
   pointer-events: none;
   user-select: none;
 }
@@ -163,7 +185,7 @@ body.racer-active .hud-layer {
 .hud-block {
   position: relative;
   padding: 7px 10px;
-  border-left: 1px solid rgba(50, 234, 255, 0.3);
+  border-left: 1px solid rgba(var(--phos-rgb), 0.3);
   background: linear-gradient(90deg, rgba(0, 24, 34, 0.42), rgba(0, 10, 16, 0.08) 78%, transparent);
 }
 
@@ -174,13 +196,13 @@ body.racer-active .hud-layer {
   bottom: 0;
   width: 34px;
   height: 1px;
-  background: rgba(50, 234, 255, 0.35);
+  background: rgba(var(--phos-rgb), 0.35);
 }
 
 .hud-label {
   font-size: 0.54rem;
   letter-spacing: 0.2em;
-  color: rgba(50, 234, 255, 0.62);
+  color: rgba(var(--phos-rgb), 0.62);
 }
 
 .hud-row {
@@ -205,20 +227,20 @@ body.racer-active .hud-layer {
   letter-spacing: 0.06em;
   font-variant-numeric: tabular-nums;
   color: var(--hud-white);
-  text-shadow: 0 0 18px rgba(50, 234, 255, 0.45);
+  text-shadow: 0 0 18px rgba(var(--phos-rgb), 0.45);
 }
 
 .hud-clock small {
   font-size: 0.9rem;
   letter-spacing: 0.18em;
-  color: rgba(50, 234, 255, 0.55);
+  color: rgba(var(--phos-rgb), 0.55);
 }
 
 .hud-date {
   margin-top: 2px;
   font-size: 0.6rem;
   letter-spacing: 0.22em;
-  color: rgba(50, 234, 255, 0.56);
+  color: rgba(var(--phos-rgb), 0.56);
 }
 
 .hud-spectrum {
@@ -249,7 +271,7 @@ body.racer-active .hud-layer {
 
 .hud-log .log-time {
   flex: 0 0 auto;
-  color: rgba(50, 234, 255, 0.34);
+  color: rgba(var(--phos-rgb), 0.34);
 }
 
 .hud-log .log-text {
@@ -258,7 +280,7 @@ body.racer-active .hud-layer {
 }
 
 .hud-log li[data-level='ok'] {
-  color: rgba(50, 234, 255, 0.9);
+  color: rgba(var(--phos-rgb), 0.9);
 }
 
 .hud-log li[data-level='error'] {
@@ -288,14 +310,177 @@ body.racer-active .hud-layer {
   padding-top: 3px;
   font-size: 0.52rem;
   letter-spacing: 0.18em;
-  color: rgba(50, 234, 255, 0.36);
+  color: rgba(var(--phos-rgb), 0.36);
+}
+
+/* ---------------------------- 荧光配色切换 ---------------------------- */
+.hud-phosphor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 5px;
+  pointer-events: auto;
+}
+
+.hud-phosphor-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.hud-phosphor-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 1px solid rgba(var(--phos-rgb), 0.35);
+  border-radius: 50%;
+  background: var(--dot);
+  opacity: 0.45;
+  cursor: pointer;
+  transition: opacity 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.hud-phosphor-dot:hover {
+  opacity: 0.85;
+  transform: scale(1.15);
+}
+
+.hud-phosphor-dot.active {
+  opacity: 1;
+  box-shadow: 0 0 8px var(--dot), 0 0 2px var(--dot);
+}
+
+/* --------------------------------------------------------------------------
+ * CRT 氛围层：滚动亮带 + 偶发水平同步错位 + 轻微闪烁
+ * 合成层动画，不参与布局；仅 synth 显示
+ * -------------------------------------------------------------------------- */
+.crt-ambience {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: none;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+html[data-style='synth'] .crt-ambience {
+  display: block;
+}
+
+.crt-ambience__band {
+  position: absolute;
+  top: 0;
+  left: -10%;
+  width: 120%;
+  height: 18vh;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--phos-rgb), 0) 0%,
+    rgba(var(--phos-rgb), 0.05) 42%,
+    rgba(var(--phos-white-rgb), 0.035) 52%,
+    rgba(var(--phos-rgb), 0.03) 62%,
+    rgba(var(--phos-rgb), 0) 100%
+  );
+  filter: blur(10px);
+  will-change: transform;
+  animation: crt-band-roll 14s linear infinite;
+}
+
+@keyframes crt-band-roll {
+  0% {
+    transform: translate3d(0, -30vh, 0);
+  }
+
+  33% {
+    transform: translate3d(-3px, 25vh, 0);
+  }
+
+  66% {
+    transform: translate3d(2px, 85vh, 0);
+  }
+
+  100% {
+    transform: translate3d(0, 130vh, 0);
+  }
+}
+
+.crt-ambience__tear {
+  position: absolute;
+  top: 32%;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  opacity: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(var(--phos-rgb), 0) 0%,
+    rgba(var(--phos-rgb), 0.12) 22%,
+    rgba(var(--phos-white-rgb), 0.09) 50%,
+    rgba(var(--phos-rgb), 0.12) 78%,
+    rgba(var(--phos-rgb), 0) 100%
+  );
+  filter: blur(1px);
+}
+
+.crt-ambience.is-syncing .crt-ambience__tear {
+  animation: crt-tear 0.24s steps(3, end) 1;
+}
+
+@keyframes crt-tear {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scaleX(1);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translate3d(-6px, 0, 0) scaleX(1.01);
+  }
+
+  55% {
+    opacity: 0.55;
+    transform: translate3d(7px, 0, 0) scaleX(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scaleX(1);
+  }
+}
+
+.crt-ambience__flicker {
+  position: absolute;
+  inset: 0;
+  background: rgba(var(--phos-white-rgb), 0.012);
+  animation: crt-flicker 6.5s steps(5, end) infinite;
+}
+
+@keyframes crt-flicker {
+  0%,
+  18%,
+  22%,
+  60%,
+  64%,
+  100% {
+    opacity: 0.35;
+  }
+
+  20%,
+  62% {
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 0.6;
+  }
 }
 
 /* ---------------------------- 右侧状态卡 ---------------------------- */
 .hud-card {
   position: relative;
   padding: 9px 12px 10px;
-  border: 1px solid rgba(50, 234, 255, 0.18);
+  border: 1px solid rgba(var(--phos-rgb), 0.18);
   background: linear-gradient(180deg, rgba(0, 14, 22, 0.3), rgba(0, 6, 10, 0.12));
 }
 
@@ -303,7 +488,7 @@ body.racer-active .hud-layer {
   position: absolute;
   width: 7px;
   height: 7px;
-  border-color: rgba(50, 234, 255, 0.72);
+  border-color: rgba(var(--phos-rgb), 0.72);
   border-style: solid;
   border-width: 0;
 }
@@ -346,7 +531,7 @@ body.racer-active .hud-layer {
 .hud-card-title {
   font-size: 0.54rem;
   letter-spacing: 0.22em;
-  color: rgba(50, 234, 255, 0.5);
+  color: rgba(var(--phos-rgb), 0.5);
 }
 
 .hud-card-value {
@@ -362,7 +547,7 @@ body.racer-active .hud-layer {
   margin-top: 3px;
   font-size: 0.5rem;
   letter-spacing: 0.08em;
-  color: rgba(50, 234, 255, 0.58);
+  color: rgba(var(--phos-rgb), 0.58);
 }
 
 .hud-bars {
@@ -376,8 +561,8 @@ body.racer-active .hud-layer {
 .hud-bars span {
   flex: 1;
   height: 20%;
-  background: rgba(50, 234, 255, 0.5);
-  box-shadow: 0 0 6px rgba(50, 234, 255, 0.28);
+  background: rgba(var(--phos-rgb), 0.5);
+  box-shadow: 0 0 6px rgba(var(--phos-rgb), 0.28);
   transition: height 0.35s ease;
 }
 
@@ -422,5 +607,14 @@ body.racer-active .hud-layer {
 
   .hud-bars span {
     transition: none;
+  }
+
+  .hud-phosphor-dot {
+    transition: none;
+  }
+
+  /* 减弱动效偏好下不播放任何 CRT 氛围动画 */
+  .crt-ambience {
+    display: none !important;
   }
 }

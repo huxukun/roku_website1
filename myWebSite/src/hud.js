@@ -5,6 +5,7 @@
  */
 
 import { getSnapshot, subscribe, logEvent, getSpectrum } from './hudTelemetry.js'
+import { PHOSPHORS, getPhosphor, getPhosphorName, setPhosphor } from './phosphor.js'
 
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 const MAX_LOG_LINES = 6
@@ -37,6 +38,17 @@ let rafId = null
 let lastDraw = 0
 let lastAudioState = 0
 let lastCardPaint = 0
+let phosColors = null
+
+/* canvas 不继承 CSS 变量，配色变化时在这里缓存一份 rgba 字符串 */
+function refreshPhosColors() {
+  const preset = getPhosphor()
+  phosColors = {
+    hot: `rgba(${preset.whiteRgb}, 0.95)`,
+    bar: `rgba(${preset.rgb}, 0.72)`,
+    idle: `rgba(${preset.rgb}, 0.38)`
+  }
+}
 
 const pad = (value) => String(value).padStart(2, '0')
 
@@ -67,6 +79,15 @@ function buildLeft() {
     <div class="hud-footer">
       <span>ROKU // TERMINAL</span>
       <span id="hud-version">V.----.--</span>
+    </div>
+    <div class="hud-phosphor">
+      <span class="hud-label">PHOSPHOR</span>
+      <div class="hud-phosphor-dots" id="hud-phosphor-dots" role="group" aria-label="PHOSPHOR">
+        ${Object.keys(PHOSPHORS).map((name) => {
+          const preset = PHOSPHORS[name]
+          return `<button type="button" class="hud-phosphor-dot" data-phosphor="${name}" title="${preset.label}" aria-label="${preset.label}" style="--dot:${preset.hex}"></button>`
+        }).join('')}
+      </div>
     </div>
   `
 
@@ -272,6 +293,7 @@ function drawSpectrum() {
 
   const spectrum = getSpectrum()
   const reduced = latestSnapshot?.system?.reducedMotion
+  if (!phosColors) refreshPhosColors()
 
   if (spectrum && spectrum.length > 0) {
     const step = Math.max(1, Math.floor(spectrum.length / SPECTRUM_BARS))
@@ -281,7 +303,7 @@ function drawSpectrum() {
       for (let j = 0; j < step; j += 1) sum += spectrum[i * step + j] || 0
       const value = sum / step / 255
       const barHeight = Math.max(3, value * height * 0.92)
-      ctx.fillStyle = value > 0.72 ? 'rgba(217, 254, 255, 0.95)' : 'rgba(50, 234, 255, 0.72)'
+      ctx.fillStyle = value > 0.72 ? phosColors.hot : phosColors.bar
       ctx.fillRect(i * barWidth, height - barHeight, Math.max(2, barWidth - 2), barHeight)
     }
   } else {
@@ -293,7 +315,7 @@ function drawSpectrum() {
       if (x === 0) ctx.moveTo(x, y)
       else ctx.lineTo(x, y)
     }
-    ctx.strokeStyle = 'rgba(50, 234, 255, 0.38)'
+    ctx.strokeStyle = phosColors.idle
     ctx.lineWidth = 2
     ctx.stroke()
   }
@@ -302,6 +324,31 @@ function drawSpectrum() {
     lastAudioState = now
     audioStateEl.textContent = spectrum ? 'LIVE' : 'IDLE'
   }
+}
+
+function bindPhosphor() {
+  const dots = document.getElementById('hud-phosphor-dots')
+  if (!dots) return
+
+  const sync = () => {
+    const name = getPhosphorName()
+    dots.querySelectorAll('.hud-phosphor-dot').forEach((dot) => {
+      dot.classList.toggle('active', dot.dataset.phosphor === name)
+    })
+  }
+
+  dots.addEventListener('click', (event) => {
+    const dot = event.target.closest('.hud-phosphor-dot')
+    if (!dot) return
+    setPhosphor(dot.dataset.phosphor)
+  })
+
+  window.addEventListener('phosphorChange', () => {
+    refreshPhosColors()
+    sync()
+  })
+
+  sync()
 }
 
 export function initHud() {
@@ -313,6 +360,8 @@ export function initHud() {
 
   buildLeft()
   buildRight()
+  refreshPhosColors()
+  bindPhosphor()
   updateClock()
   clockTimer = window.setInterval(updateClock, 1000)
 
