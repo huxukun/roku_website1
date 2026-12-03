@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T21:22:04Z",
+  "apod": {
+    "title": "The Dragon's Egg",
+    "date": "2026-12-03",
+    "media_type": "image",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
+    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
+    "thumbnail_url": "",
+    "explanation": "Explanation: Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara . What we see as the \" egg \" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars , possibly the result of an earlier merger in a triple star system . They orbit each other so closely that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using spectroscopy allows us to tell them apart. In some East Asian stories, dragons protect treasures of wisdom instead of gold . The Dragon's Egg is helping us to improve our knowledge of the fates and properties of massive stars. Tomorrow's picture: what's next?",
+    "copyright": "Anirudh Shastry"
+  },
+  "moon": {
+    "phase": 0.833,
+    "illumination": 0.252,
+    "name": "残月",
+    "emoji": "🌘"
+  },
+  "sun": {
+    "sunrise": "06:49",
+    "sunset": "17:00"
+  },
+  "planets": [
+    {
+      "name": "木星",
+      "azimuth": "南",
+      "altitude": 71,
+      "time": "05:00"
+    },
+    {
+      "name": "火星",
+      "azimuth": "东南",
+      "altitude": 69,
+      "time": "05:00"
+    },
+    {
+      "name": "土星",
+      "azimuth": "南",
+      "altitude": 58,
+      "time": "20:00"
+    },
+    {
+      "name": "金星",
+      "azimuth": "东南",
+      "altitude": 18,
+      "time": "05:00"
+    }
+  ],
+  "event": {
+    "name": "双子座流星雨",
+    "date": "2026-12-14",
+    "days": 10,
+    "zhr": 150
+  }
+}
