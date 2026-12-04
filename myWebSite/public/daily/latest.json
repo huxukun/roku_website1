@@ -1,15 +1,15 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T21:22:04Z",
+  "generated_at": "2026-12-04T10:56:35Z",
   "apod": {
-    "title": "The Dragon's Egg",
-    "date": "2026-12-03",
+    "title": "Northern Mercury from BepiColombo",
+    "date": "2026-12-04",
     "media_type": "image",
-    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
-    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip",
+    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip",
     "thumbnail_url": "",
-    "explanation": "Explanation: Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara . What we see as the \" egg \" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars , possibly the result of an earlier merger in a triple star system . They orbit each other so closely that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using spectroscopy allows us to tell them apart. In some East Asian stories, dragons protect treasures of wisdom instead of gold . The Dragon's Egg is helping us to improve our knowledge of the fates and properties of massive stars. Tomorrow's picture: what's next?",
-    "copyright": "Anirudh Shastry"
+    "explanation": "Explanation: Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself , the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun ! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA's Mercury Planetary Orbiter and JAXA's Mercury Magnetospheric Orbiter . Tomorrow's picture: MESSENGER's First Day",
+    "copyright": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO"
   },
   "moon": {
     "phase": 0.833,
