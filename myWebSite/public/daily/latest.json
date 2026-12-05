@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:56:35Z",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:22:22Z",
   "apod": {
     "title": "Northern Mercury from BepiColombo",
     "date": "2026-12-04",
@@ -12,13 +12,13 @@
     "copyright": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO"
   },
   "moon": {
-    "phase": 0.833,
-    "illumination": 0.252,
+    "phase": 0.866,
+    "illumination": 0.166,
     "name": "残月",
     "emoji": "🌘"
   },
   "sun": {
-    "sunrise": "06:49",
+    "sunrise": "06:50",
     "sunset": "17:00"
   },
   "planets": [
@@ -30,7 +30,7 @@
     },
     {
       "name": "火星",
-      "azimuth": "东南",
+      "azimuth": "南",
       "altitude": 69,
       "time": "05:00"
     },
@@ -50,7 +50,7 @@
   "event": {
     "name": "双子座流星雨",
     "date": "2026-12-14",
-    "days": 10,
+    "days": 9,
     "zhr": 150
   }
 }
