@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T03:22:22Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T02:59:32Z",
   "apod": {
-    "title": "Northern Mercury from BepiColombo",
-    "date": "2026-12-04",
+    "title": "MESSENGER's First Day",
+    "date": "2026-12-05",
     "media_type": "image",
-    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip",
-    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
     "thumbnail_url": "",
-    "explanation": "Explanation: Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself , the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun ! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA's Mercury Planetary Orbiter and JAXA's Mercury Magnetospheric Orbiter . Tomorrow's picture: MESSENGER's First Day",
-    "copyright": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO"
+    "explanation": "Explanation: One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011 , during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet . The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude meridian . After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter's pioneering exploration of the rocky terrestrial world. Tomorrow's picture: Sunday's Childe",
+    "copyright": "NASA / JHU APL / CIW"
   },
   "moon": {
-    "phase": 0.866,
-    "illumination": 0.166,
+    "phase": 0.9,
+    "illumination": 0.095,
     "name": "残月",
     "emoji": "🌘"
   },
   "sun": {
-    "sunrise": "06:50",
+    "sunrise": "06:51",
     "sunset": "17:00"
   },
   "planets": [
@@ -50,7 +50,7 @@
   "event": {
     "name": "双子座流星雨",
     "date": "2026-12-14",
-    "days": 9,
+    "days": 8,
     "zhr": 150
   }
 }
