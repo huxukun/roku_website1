@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T02:59:32Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:01:40Z",
   "apod": {
-    "title": "MESSENGER's First Day",
-    "date": "2026-12-05",
-    "media_type": "image",
-    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
-    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
-    "thumbnail_url": "",
-    "explanation": "Explanation: One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011 , during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet . The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude meridian . After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter's pioneering exploration of the rocky terrestrial world. Tomorrow's picture: Sunday's Childe",
-    "copyright": "NASA / JHU APL / CIW"
+    "title": "Parker: Sounds of the Solar Wind",
+    "date": "2026-12-06",
+    "media_type": "video",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+    "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+    "explanation": "Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound . The disarming audio track of the featured video recounts several of these reverberations , including spooky-sounding plasma oscillations ( heard first ), hurricane-sounding whistler mode waves ( heard next ), and hard-to-describe dispersive chirping waves ( heard last ). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth , Jupiter , Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic ray s impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences. Tomorrow's picture: Andromeda Deep",
+    "copyright": "NASA , JHUAPL , Naval Research Lab , Parker Solar Probe ; Processing: Avi Solomon"
   },
   "moon": {
-    "phase": 0.9,
-    "illumination": 0.095,
+    "phase": 0.934,
+    "illumination": 0.042,
     "name": "残月",
     "emoji": "🌘"
   },
   "sun": {
-    "sunrise": "06:51",
+    "sunrise": "06:52",
     "sunset": "17:00"
   },
   "planets": [
@@ -50,7 +50,7 @@
   "event": {
     "name": "双子座流星雨",
     "date": "2026-12-14",
-    "days": 8,
+    "days": 7,
     "zhr": 150
   }
 }
