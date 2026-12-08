@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T03:01:40Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:26:06Z",
   "apod": {
-    "title": "Parker: Sounds of the Solar Wind",
-    "date": "2026-12-06",
-    "media_type": "video",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
-    "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
-    "explanation": "Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound . The disarming audio track of the featured video recounts several of these reverberations , including spooky-sounding plasma oscillations ( heard first ), hurricane-sounding whistler mode waves ( heard next ), and hard-to-describe dispersive chirping waves ( heard last ). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth , Jupiter , Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic ray s impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences. Tomorrow's picture: Andromeda Deep",
-    "copyright": "NASA , JHUAPL , Naval Research Lab , Parker Solar Probe ; Processing: Avi Solomon"
+    "title": "Deep Andromeda",
+    "date": "2026-12-07",
+    "media_type": "image",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+    "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+    "thumbnail_url": "",
+    "explanation": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of bright blue stars . The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy . Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda. Tomorrow's Picture: Roman Sees",
+    "copyright": "Kay Ogetay"
   },
   "moon": {
-    "phase": 0.934,
-    "illumination": 0.042,
+    "phase": 0.968,
+    "illumination": 0.01,
     "name": "残月",
     "emoji": "🌘"
   },
@@ -38,19 +38,19 @@
       "name": "土星",
       "azimuth": "南",
       "altitude": 58,
-      "time": "20:00"
+      "time": "19:00"
     },
     {
       "name": "金星",
       "azimuth": "东南",
-      "altitude": 18,
+      "altitude": 19,
       "time": "05:00"
     }
   ],
   "event": {
     "name": "双子座流星雨",
     "date": "2026-12-14",
-    "days": 7,
+    "days": 6,
     "zhr": 150
   }
 }
