@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:51:54Z",
+  "apod": {
+    "title": "Wings of the Seagull Nebula",
+    "date": "2026-12-14",
+    "media_type": "image",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+    "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+    "thumbnail_url": "",
+    "explanation": "Explanation: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon . They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor's Helmet . Tomorrow's picture: Open Space",
+    "copyright": "Yaguang Wan"
+  },
+  "moon": {
+    "phase": 0.171,
+    "illumination": 0.262,
+    "name": "蛾眉月",
+    "emoji": "🌒"
+  },
+  "sun": {
+    "sunrise": "06:57",
+    "sunset": "17:01"
+  },
+  "planets": [
+    {
+      "name": "火星",
+      "azimuth": "南",
+      "altitude": 70,
+      "time": "05:00"
+    },
+    {
+      "name": "木星",
+      "azimuth": "南",
+      "altitude": 70,
+      "time": "04:00"
+    },
+    {
+      "name": "土星",
+      "azimuth": "南",
+      "altitude": 59,
+      "time": "19:00"
+    },
+    {
+      "name": "金星",
+      "azimuth": "东南",
+      "altitude": 19,
+      "time": "05:00"
+    }
+  ],
+  "event": {
+    "name": "双子座流星雨",
+    "date": "2026-12-14",
+    "days": 0,
+    "zhr": 150
+  }
+}
