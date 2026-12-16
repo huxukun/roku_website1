@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T09:42:40Z",
+  "apod": {
+    "title": "LBN 777: the Baby Eagle Nebula",
+    "date": "2026-12-16",
+    "media_type": "image",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+    "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+    "thumbnail_url": "",
+    "explanation": "Explanation: From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula . It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud , a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars . The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula , for example, was seen by the Mayans as a cosmic fire of creation . The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see ? Tomorrow's picture: Did you catch the Geminids?",
+    "copyright": "Nicola Bugin"
+  },
+  "moon": {
+    "phase": 0.239,
+    "illumination": 0.465,
+    "name": "上弦",
+    "emoji": "🌓"
+  },
+  "sun": {
+    "sunrise": "06:58",
+    "sunset": "17:02"
+  },
+  "planets": [
+    {
+      "name": "木星",
+      "azimuth": "南",
+      "altitude": 71,
+      "time": "04:00"
+    },
+    {
+      "name": "火星",
+      "azimuth": "南",
+      "altitude": 69,
+      "time": "05:00"
+    },
+    {
+      "name": "土星",
+      "azimuth": "南",
+      "altitude": 59,
+      "time": "19:00"
+    },
+    {
+      "name": "金星",
+      "azimuth": "东南",
+      "altitude": 19,
+      "time": "05:00"
+    }
+  ],
+  "event": {
+    "name": "小熊座流星雨",
+    "date": "2026-12-22",
+    "days": 6,
+    "zhr": 10
+  }
+}
