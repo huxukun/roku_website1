@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:42:40Z",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T02:03:44Z",
   "apod": {
     "title": "LBN 777: the Baby Eagle Nebula",
     "date": "2026-12-16",
@@ -12,8 +12,8 @@
     "copyright": "Nicola Bugin"
   },
   "moon": {
-    "phase": 0.239,
-    "illumination": 0.465,
+    "phase": 0.273,
+    "illumination": 0.571,
     "name": "上弦",
     "emoji": "🌓"
   },
@@ -50,7 +50,7 @@
   "event": {
     "name": "小熊座流星雨",
     "date": "2026-12-22",
-    "days": 6,
+    "days": 5,
     "zhr": 10
   }
 }
