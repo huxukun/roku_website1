@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:15:03Z",
+  "apod": {
+    "title": "Geminids Between Winter Walnut Trees",
+    "date": "2026-12-17",
+    "media_type": "image",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+    "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+    "thumbnail_url": "",
+    "explanation": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere 's winter . If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins , or you might look out for one of the next opportunities . Unusually for meteor showers , the Geminids are caused by dust grains from an asteroid , not by a comet . Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results . Gallery: Geminids Meteor Shower of 2026 Tomorrow's picture: twin bursts?",
+    "copyright": "Eder Galway"
+  },
+  "moon": {
+    "phase": 0.307,
+    "illumination": 0.674,
+    "name": "盈凸月",
+    "emoji": "🌔"
+  },
+  "sun": {
+    "sunrise": "06:59",
+    "sunset": "17:02"
+  },
+  "planets": [
+    {
+      "name": "木星",
+      "azimuth": "南",
+      "altitude": 71,
+      "time": "04:00"
+    },
+    {
+      "name": "火星",
+      "azimuth": "南",
+      "altitude": 69,
+      "time": "05:00"
+    },
+    {
+      "name": "土星",
+      "azimuth": "南",
+      "altitude": 59,
+      "time": "19:00"
+    },
+    {
+      "name": "金星",
+      "azimuth": "东南",
+      "altitude": 19,
+      "time": "05:00"
+    }
+  ],
+  "event": {
+    "name": "小熊座流星雨",
+    "date": "2026-12-22",
+    "days": 4,
+    "zhr": 10
+  }
+}
